@@ -125,6 +125,6 @@ Full test results: [Validation Report](docs/VALIDATION.md)
 
 ## Project Status
 
-**Completed and validated.**
+**GNS3 lab completed; all nine documented validation tests passed.**
 
 The final environment demonstrates a working multi-segment network in which routing and Internet access remain operational while security boundaries are enforced and administrative exposure is reduced through RouterOS hardening.
